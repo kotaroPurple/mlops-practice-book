@@ -1,7 +1,7 @@
 terraform {
   required_version = ">= 1.9, < 2.0"
   backend "s3" {
-    bucket = "<your-tfstate-bucket-name>" # 作成したS3バケット名を設定する
+    bucket = "mlops-terraform-tfstate-ko02" # 作成したS3バケット名を設定する
     key    = "terraform.tfstate"
     region = "ap-northeast-1"
 
