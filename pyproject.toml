@@ -23,8 +23,8 @@ dependencies = [
     "uvicorn>=0.34.0",
 ]
 
-[tool.uv]
-dev-dependencies = [
+[dependency-groups]
+dev = [
     "ipywidgets>=8.1.5",
     "jupyterlab>=4.3.4",
     "moto>=5.1.4",
